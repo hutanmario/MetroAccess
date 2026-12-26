@@ -1,0 +1,21 @@
+{
+  "projectionHash": "3e8bd3715b80a6e050dfaa8f34d4e3d0832a8aad58c730b71d021c0671aa7d10",
+  "baselineRevision": "2f72a08fa7741e90ddb8c895d1363526f8e50d187c63be32d94509e003eb2896",
+  "candidateRevision": "c1eec84f92d34bbe2dd004a85f8770e67d65105b0a8b83323175b26fc753f8e1",
+  "orderedPairs": 3192,
+  "variants": 48,
+  "alternativesRequested": 2,
+  "originalV2Search": true,
+  "input": "hashed plans",
+  "routeCountHistogram": {
+    "3": 2994,
+    "1": 200,
+    "2": 34,
+    "0": 12
+  },
+  "matchingIncompleteSearches": 0,
+  "projectedEdges": 2973,
+  "mismatches": 0,
+  "routeSignatureHash": "c620b5a3d675da2e08bfd852f5f5df2f277a539826630e7708490d99d9d6e9d1",
+  "seconds": 215.353
+}

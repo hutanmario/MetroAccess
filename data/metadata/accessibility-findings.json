@@ -1,0 +1,19 @@
+{
+  "asOf": "2026-11-18",
+  "documentedFindings": [
+    {"id": "finding:reported-153-lifts", "target": "network", "field": "reportedLiftCount", "value": 153, "scope": "Inventar Metrorex în exercițiul 2024", "sourceId": "metrorex-financial-2024", "locator": "Raport de durabilitate, p. 26", "evidenceStatus": "VERIFIED_REAL"},
+    {"id": "finding:reported-146-lifts", "target": "network", "field": "reportedLiftCount", "value": 146, "scope": "Fișă informativă fără dată de referință precizată", "sourceId": "metrorex-access-overview", "locator": "p. 1, lista dotărilor", "evidenceStatus": "VERIFIED_REAL"},
+    {"id": "finding:special-fare-gates", "target": "network", "field": "documentedSpecialGates", "value": true, "scope": "Instrucțiune generală pentru porți speciale de acces la nivelul vestibulului", "sourceId": "metrorex-gate-instruction", "locator": "p. 7, definiția porții de acces speciale", "evidenceStatus": "VERIFIED_REAL"},
+    {"id": "finding:tudor-arghezi-opening", "target": "site:tudor-arghezi", "field": "equipmentAtOpening", "value": {"liftCount": 7, "escalatorCount": 7, "entranceCount": 5}, "scope": "Dotări declarate la deschiderea din 15 noiembrie 2023", "sourceId": "metrorex-tudor-arghezi-opening", "locator": "Paragraful «Stația de metrou supraterană Tudor Arghezi»", "evidenceStatus": "VERIFIED_REAL"},
+    {"id": "finding:lift-procurement-1mai-gara-nord", "target": "site:1-mai + site:gara-de-nord-2", "field": "awardedLiftReplacementCount", "value": 4, "scope": "Cantitate totală atribuită pentru ambele amplasamente, fără probă de recepție sau stare actuală", "sourceId": "metrorex-lift-procurement-2019", "locator": "pp. 1–2, secțiunile II.2.4 și V.2.1", "evidenceStatus": "VERIFIED_REAL"},
+    {"id": "finding:eroilor-1-historic-gap", "target": "site:eroilor-1", "field": "historicLiftInstallationChallenge", "value": true, "scope": "Raportul intermediar PMUD include Eroilor 1 printre stațiile cu probleme de instalare. Feedul ulterior raportează rute prin lift la Eroilor. Corelarea echipamentelor cu amplasamentul și parcursul efectiv necesită verificare.", "sourceId": "tpbi-pmud-interim", "locator": "p. 134, Stații", "evidenceStatus": "VERIFIED_REAL"}
+  ],
+  "unknowns": [
+    {"field": "operationalStatus", "scope": "Lifturi, porți, accese și parcursuri interioare", "neededEvidence": "Observație pe activ sau acces, cu identificator, stare și interval valabil pentru călătorie."},
+    {"field": "physicalPlatformFaceId", "scope": "Referințele direcționale TPBI", "neededEvidence": "Plan de peron sau confirmare a feței fizice, cu amplasament și sens. Codurile GTFS pot coincide între amplasamente."},
+    {"field": "boardingInterface", "scope": "Îmbarcare și debarcare per față și categorie de tren", "neededEvidence": "Identificarea punctului de oprire și măsurarea golului și a diferenței de nivel, cu condiții de asistență când sunt necesare."},
+    {"field": "pathwayGeometry", "scope": "Legăturile din pathways.txt", "neededEvidence": "Lățimi, pante, trepte, distanțe, niveluri interioare, dimensiuni lift și tipuri de porți confirmate pe segment."},
+    {"field": "verifiedTransferPath", "scope": "Perechile direcționale din complexele de corespondență", "neededEvidence": "Succesiune fizică măsurată între fețe, inclusiv punctul schimbării, accesul prin poartă și funcționarea echipamentelor."},
+    {"field": "archiveRedistribution", "scope": "Arhiva TPBI și extractele derivate", "neededEvidence": "Termeni de reutilizare aplicați explicit arhivei GTFS regionale."}
+  ]
+}

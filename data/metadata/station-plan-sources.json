@@ -1,0 +1,1844 @@
+{
+  "reviewedOn": "2026-11-18",
+  "complexSearchIds": [
+    "1-decembrie-1918",
+    "1-mai",
+    "academia-militara",
+    "anghel-saligny",
+    "aparatorii-patriei",
+    "aurel-vlaicu",
+    "aviatorilor",
+    "basarab",
+    "berceni",
+    "constantin-brancoveanu",
+    "constantin-brancusi",
+    "costin-georgian",
+    "crangasi",
+    "dimitrie-leonida",
+    "dristor",
+    "eroii-revolutiei",
+    "eroilor",
+    "favorit",
+    "gara-de-nord",
+    "gorjului",
+    "grivita",
+    "grozavesti",
+    "izvor",
+    "jiului",
+    "laminorului",
+    "lujerului",
+    "mihai-bravu",
+    "nicolae-grigorescu",
+    "nicolae-teclu",
+    "obor",
+    "orizont",
+    "pacii",
+    "pantelimon",
+    "parc-bazilescu",
+    "parc-drumul-taberei",
+    "petrache-poenaru",
+    "piata-iancului",
+    "piata-muncii",
+    "piata-romana",
+    "piata-sudului",
+    "piata-unirii",
+    "piata-victoriei",
+    "pipera",
+    "politehnica",
+    "preciziei",
+    "raul-doamnei",
+    "republica",
+    "romancierilor",
+    "stefan-cel-mare",
+    "straulesti",
+    "timpuri-noi",
+    "tineretului",
+    "titan",
+    "tudor-arghezi",
+    "tudor-vladimirescu",
+    "universitate",
+    "valea-ialomitei"
+  ],
+  "sources": [
+    {
+      "id": "pmb-puz-m5",
+      "publisher": "Primăria Municipiului București / Metrorex, beneficiar",
+      "title": "PUZ Linia 5 · planșe ale stațiilor, documentație publicată la consultare",
+      "url": "https://doc.pmb.ro/consiliu/dezbatere/753/04_20100805.pdf",
+      "dateOfDocument": "2010",
+      "retrievedAt": "2026-11-18",
+      "category": "DESIGN",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 37,
+      "sha256": "452ac7b52097b9992df6fc13693b7715b26d6e3872c7d7f6810cec6a61a1a857",
+      "note": "Paginile 28–37 au fost verificate vizual. Publicarea planșelor de proiect nu certifică execuția sau starea de exploatare."
+    },
+    {
+      "id": "pmb-m5-decision",
+      "publisher": "Consiliul General al Municipiului București",
+      "title": "HCGMB 300/2010 · PUZ Linia 5 de metrou",
+      "url": "https://doc.pmb.ro/legis/acteinterne/2010/27676/H300_10.pdf",
+      "dateOfDocument": "2010-10-29",
+      "retrievedAt": "2026-11-18",
+      "category": "APPROVAL",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 2,
+      "sha256": "c32ec1368973ff90327b754d0f9cdfe4b4735d05334c470d08dc68996338b330",
+      "note": "Hotărârea aprobă PUZ-ul. Planșele citate distinct provin din documentația de consultare."
+    },
+    {
+      "id": "metrorex-m5-2014",
+      "publisher": "Metrorex",
+      "title": "Stadiul lucrărilor M5 și denumirile de proiect",
+      "url": "https://www.metrorex.ro/storage/documents/171403062714%20-%2014.04.2014%20Comunicat%20POS-T-Stadiul%20lucrarilor%20Liniei%20de%20Metrou%20Magistrala%205%20Sec%C5%A3iunea%20Raul%20Doamnei-Eroilor-Opera%20inclusiv%20Valea%20Ialomitei%20.pdf",
+      "dateOfDocument": "2014-04-14",
+      "retrievedAt": "2026-11-18",
+      "category": "CONSTRUCTION_PROGRESS",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 1,
+      "sha256": "dc184b127421d928c244e7c9b75e4d737e86225fdbb36fa72d9bc5c665888bec"
+    },
+    {
+      "id": "metrorex-m5-open",
+      "publisher": "Metrorex",
+      "title": "Inaugurarea M5",
+      "url": "https://www.metrorex.ro/storage/documents/1714038252M%20-%20Comunicat%20POIM%20-%20Inaugurare%20M5%20-%2015.09.2020.pdf",
+      "dateOfDocument": "2020-09-15",
+      "retrievedAt": "2026-11-18",
+      "category": "OPENING",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 2,
+      "sha256": "791f15a22681fd5390008223e7558d6b9d88192ab4b100e0232168453c6ccbfc"
+    },
+    {
+      "id": "metrorex-m5-close",
+      "publisher": "Metrorex",
+      "title": "Finalizarea proiectului M5, faza II",
+      "url": "https://www.metrorex.ro/storage/documents/1771327704Comunicat%20Finalizare%20Contract%20finantare-Magistrala%205%20-Sectiunea%20Raul%20Doamnei%20-%20Eroilor%20-%20Faza%20II.pdf",
+      "dateOfDocument": "2026-02-17",
+      "retrievedAt": "2026-11-18",
+      "category": "PROJECT_COMPLETION",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 2,
+      "sha256": "c1820d66e48d262f2183a6c0a1fa1ec14e96456b85db18e7698c7c6027a696dc"
+    },
+    {
+      "id": "metrorex-eroilor-2023",
+      "publisher": "Metrorex",
+      "title": "Finalizarea adaptării Eroilor 1 și deschiderea pasajelor către Eroilor 2",
+      "url": "https://www.metrorex.ro/storage/documents/1714038332P%20-%20Comunicat%20finalizarea%20lucrarilor%20de%20adaptare%20a%20statiei%20Eroilor1%20M5-09.03.2023.pdf",
+      "dateOfDocument": "2023-03-15",
+      "retrievedAt": "2026-11-18",
+      "category": "OPENING",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 2,
+      "sha256": "9ad858e32da16f4086b303d3ced48234aa7abc673cdcfa96df6983bd03d509f7"
+    },
+    {
+      "id": "metrorex-m4-2017",
+      "publisher": "Metrorex",
+      "title": "Deschiderea stațiilor Laminorului și Străulești",
+      "url": "https://www.metrorex.ro/storage/documents/1716792359Inaugurare%20LAMINORULUI%20si%20STRAULESTI%20-%2031.03.2017.pdf",
+      "dateOfDocument": "2017-03-31",
+      "retrievedAt": "2026-11-18",
+      "category": "OPENING",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 1,
+      "sha256": "f61242e8f6ba3632e10ae0283ffc7abd0a94ab91eeb1d67ec278faf35205189e"
+    },
+    {
+      "id": "metrorex-m4-description",
+      "publisher": "Metrorex",
+      "title": "Scurt istoric al stațiilor Laminorului și Străulești",
+      "url": "https://www.metrorex.ro/storage/documents/1714037230J%2520-%2520Comunicat%2520POIM-Prezentare%2520proiect%2520Magistrala%25204%2520de%2520metrou.pdf",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "PROJECT_DESCRIPTION",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 4,
+      "sha256": "e5d16fdcc98b835e4fecac68273d14a78743edaea82a37e7146d3a3dd04c1123"
+    },
+    {
+      "id": "metrorex-tudor-2023",
+      "publisher": "Metrorex",
+      "title": "Darea în exploatare Tudor Arghezi",
+      "url": "https://www.metrorex.ro/storage/documents/171387585715%20noiembrie%202023-%20Darea%20%C3%AEn%20exploatare%20a%20sta%C8%9Biei%20de%20metrou%20Tudor%20Arghezi.pdf",
+      "dateOfDocument": "2023-11-15",
+      "retrievedAt": "2026-11-18",
+      "category": "OPENING",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 2,
+      "sha256": "9f8631cee73421cb3d8200d6eb36257cf3de8fe7018811eb98fa55f6b60ce62a"
+    },
+    {
+      "id": "metrorex-equipment-recent",
+      "publisher": "Metrorex",
+      "title": "Stații dotate cu scări rulante, lifturi și platforme",
+      "url": "https://www.metrorex.ro/storage/documents/1779877819Statii%20cu%20lifturi%2C%20scari%20rulante%2C%20platforme.pdf",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "DOCUMENTARY_INVENTORY",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 3,
+      "sha256": "7ac1263e001998a593c0406dd913852f9cd5466501f82783de77ba97000f0a42",
+      "note": "Metadatele PDF indică generarea la 27 mai 2026. Documentul nu indică data observațiilor sau disponibilitatea pe activ."
+    },
+    {
+      "id": "metrorex-accessible-tactile-2023",
+      "publisher": "Metrorex",
+      "title": "Recepția lucrărilor pentru accesibilitatea persoanelor cu deficiențe de vedere",
+      "url": "https://www.metrorex.ro/storage/documents/1714044036Comunicat%20de%20pres%C4%83%20finalizare%20accesibilizare%20sta%C8%9Bii%20de%20metrou%20-23.10.2023.pdf",
+      "dateOfDocument": "2023-10-23",
+      "retrievedAt": "2026-11-18",
+      "category": "PROJECT_COMPLETION",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 2,
+      "sha256": "45423278defa5e20c2ac2dd233fe71ae4ff7ab7fee9c0d42aa424f10cfd92e41"
+    },
+    {
+      "id": "metrorex-iancului-2023",
+      "publisher": "Metrorex",
+      "title": "Accesibilizarea stației Piața Iancului pentru persoane cu deficiențe de vedere",
+      "url": "https://www.metrorex.ro/storage/documents/1714044082Comunicat%20POIM%20Accesibilizarea%20statiilor%20de%20metrou%20-Piata%20Iancului-31.05.2023.pdf",
+      "dateOfDocument": "2023-05-31",
+      "retrievedAt": "2026-11-18",
+      "category": "PROJECT_COMPLETION",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 2,
+      "sha256": "e3a99df4e3be7d0512a0939b1f0be8c364f37c36df4cc9595267832cd296ce6e"
+    },
+    {
+      "id": "ps4-aparatorii-2024",
+      "publisher": "Primăria Sectorului 4",
+      "title": "Documentația propunerii pentru al doilea acces la Apărătorii Patriei",
+      "url": "https://ps4.ro/wp-content/uploads/2024/12/pr-nr.280-04.12.2024.pdf",
+      "dateOfDocument": "2024-12-04",
+      "retrievedAt": "2026-11-18",
+      "category": "PROPOSAL",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 8,
+      "sha256": "6ee327456f463a039d70de7727722bfef5dc8c14b2383ac869e63c7ccf8d711f"
+    },
+    {
+      "id": "tpbi-pmud-study",
+      "publisher": "TPBI",
+      "title": "Raport asupra analizei situației existente · R06 · anexa 6.2",
+      "url": "https://tpbi.ro/file/2025/07/R06-Raport-asupra-analizei-situatiei-existente.pdf",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "HISTORICAL_SYNTHESIS",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 225,
+      "sha256": "6a8f8877ea4b28bc53924a82254b3cafd03323f31905569876ba92f849dd3384",
+      "note": "Materialul din anexa 6.2 atribuie explicit descrierile proiectului Grow Up Romania. Documentul și harta nu sunt două confirmări independente."
+    },
+    {
+      "id": "growup-map",
+      "publisher": "Grow Up Romania",
+      "title": "Harta lifturilor și răspuns Metrorex reprodus de destinatar",
+      "url": "https://growupromania.ro/proiecte/harta-lifturilor-accesibilitate-metrou-bucuresti/",
+      "dateOfDocument": "2017",
+      "retrievedAt": "2026-11-18",
+      "category": "HISTORICAL_FIELD_REPORT",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "note": "Proiectul a început în 2017, iar pagina indică și o actualizare editorială în 2026. Data din registru se referă la răspunsul Metrorex publicat de destinatar. Totalul din articol are altă unitate decât numărul de marcaje din exportul Google My Maps."
+    },
+    {
+      "id": "growup-mymaps",
+      "publisher": "Grow Up Romania",
+      "title": "Harta colaborativă a acceselor, export public KML",
+      "url": "https://www.google.com/maps/d/kml?mid=1hfsC-HRP3CXjhp-HXwTMO7HooV4&forcekml=1",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "COMMUNITY_MAP",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "sha256": "1e709a2f3747350c75e1688db696161f75e9b15025d8a26a15a11952e0fb78ff",
+      "note": "Exportul conține 50 de marcaje atribuite nominal la 48 de complexe. 11 au descrieri, iar patru folosesc stilul albastru deschis asociat avertismentelor. Marcajele nu au câmpuri KML de dată sau interval. Unele sunt la nivel de complex."
+    },
+    {
+      "id": "metrorex-network-lift-symbol-map",
+      "publisher": "Metrorex",
+      "title": "Harta rețelei de metrou cu simbol pentru stațiile cu lifturi",
+      "url": "https://www.metrorex.ro/storage/documents/1746816849HartaMtx%202024.pdf",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "NETWORK_MAP_WITH_ACCESSIBILITY_SYMBOLS",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 1,
+      "sha256": "877ad1982cd22e284864b7e98c20f701b4eca0bbcb46bbbb8450811b259df301",
+      "note": "Harta oficială indicată de Grow Up Romania a fost verificată vizual. Simbolul se aplică stației. PDF-ul nu conține planuri pe nivel, identificatori pe echipament sau timp de valabilitate. Metadatele fișierului indică generarea în 9 mai 2025."
+    },
+    {
+      "id": "metrorex-request",
+      "publisher": "Metrorex",
+      "title": "Solicitare informații · legislație",
+      "url": "https://www.metrorex.ro/solicitare-informatii-legislatie",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "REQUEST_CHANNEL",
+      "reuse": "FACTUAL_CITATION_ONLY"
+    },
+    {
+      "id": "metrorex-contact",
+      "publisher": "Metrorex",
+      "title": "Contact · solicitări pe Legea 544/2001",
+      "url": "https://www.metrorex.ro/contact",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "REQUEST_CHANNEL",
+      "reuse": "FACTUAL_CITATION_ONLY"
+    },
+    {
+      "id": "metrorex-m5-archive-eroilor-2",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Eroilor 2",
+      "url": "https://web.archive.org/web/20201012211013id_/https://metrorexm5.ro/img/plan_eroilor.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "85c829821f4b794b006480bb275147184b44843c26a21c5d0be288c2070f7914",
+      "imagePixels": [
+        2586,
+        1322
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-academia-militara",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Academia Militară",
+      "url": "https://web.archive.org/web/20201012211055id_/https://metrorexm5.ro/img/plan_academiamilitara.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "7082b63e800a37b82bdc8aae2ef40bc81022ee1aeb6c494223c3c6470e2e92ea",
+      "imagePixels": [
+        2487,
+        1469
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-orizont",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Orizont",
+      "url": "https://web.archive.org/web/20201012211203id_/https://metrorexm5.ro/img/plan_orizont.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "d4a765e90cb5e31d08bc0fc9ce141a7b66c595be809a6cf1dab38d95195a831b",
+      "imagePixels": [
+        2254,
+        923
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-favorit",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Favorit",
+      "url": "https://web.archive.org/web/20201012211302id_/https://metrorexm5.ro/img/plan_favorit.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "08c54d8d3833ecae96fa54a74c1880ecda32e2062f58a4b74e64c8d3b140b669",
+      "imagePixels": [
+        2628,
+        861
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-tudor-vladimirescu",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Tudor Vladimirescu",
+      "url": "https://web.archive.org/web/20201012210846id_/https://metrorexm5.ro/img/plan_tudorvladimirescu.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "42bd89d421ee9411be6f664032798f4057bec4141e94e953cd398698383dd00e",
+      "imagePixels": [
+        2123,
+        1079
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-parc-drumul-taberei",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Parc Drumul Taberei",
+      "url": "https://web.archive.org/web/20201012210539id_/http://metrorexm5.ro/img/plan_parcdrumultaberei.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "0740d5e45f9bbe9e7bb9a9d27d899a1205625b5fc2f912d12b2dc0e43c0e4ac8",
+      "imagePixels": [
+        1854,
+        860
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-romancierilor",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Romancierilor",
+      "url": "https://web.archive.org/web/20201012211356id_/https://metrorexm5.ro/img/plan_romancierilor.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "3818d96c72663ccec1b576a3a9b02b03bb7554d72e073e03cbf9dd2c2c979784",
+      "imagePixels": [
+        2446,
+        1061
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-constantin-brancusi",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Constantin Brâncuși",
+      "url": "https://web.archive.org/web/20201012211913id_/https://metrorexm5.ro/img/plan_valeaargesului.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "a102d44abc9fc970b0ae926da2d23c2e591e5c468bd3c4661debbdf851c3a78c",
+      "imagePixels": [
+        2474,
+        1090
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-valea-ialomitei",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Valea Ialomiței",
+      "url": "https://web.archive.org/web/20201012211442id_/https://metrorexm5.ro/img/plan_valeaialomitei.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "feceb6ac2c49a0d712b3ce9c0d1366bf19ecf4d024cce1ad91fa42012628712a",
+      "imagePixels": [
+        1400,
+        611
+      ]
+    },
+    {
+      "id": "metrorex-m5-archive-raul-doamnei",
+      "publisher": "Metrorex · fostul site al proiectului M5",
+      "title": "Plan de situație · Râul Doamnei",
+      "url": "https://web.archive.org/web/20201012212008id_/https://metrorexm5.ro/img/plan_drumultaberei.png",
+      "dateOfDocument": null,
+      "retrievedAt": "2026-11-18",
+      "category": "ARCHIVED_PROJECT_IMAGE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "snapshotDate": "2020-10-12",
+      "sha256": "3b9e6df760d8d4afca77fc5021f8f169f1ecb9ed900b6d2c4f9ec80f72bb4d3d",
+      "imagePixels": [
+        1353,
+        624
+      ]
+    },
+    {
+      "id": "oar-parcaj-universitate-anexa-3",
+      "publisher": "OAR · piese desenate Prointec România pentru PMB",
+      "title": "Parcaj Universitate · anexa 3",
+      "url": "https://oar.archi/wp-content/uploads/2011/07/ANEXA-3-PIESE-DESENATE.zip",
+      "dateOfDocument": "2011-08",
+      "retrievedAt": "2026-11-18",
+      "category": "PROJECT_ARCHIVE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "sha256": "a7b3f63fccc8b152685e22ab1d7ffd4d3effec0cedbca16e259de44197c4022c"
+    },
+    {
+      "id": "metroul-sf-tudor-borderou",
+      "publisher": "S.C. Metroul S.A. · copie publicată pe Scribd",
+      "title": "Studiu de fezabilitate Berceni–Centură · borderou semnat P738/2018–SF.01-BD",
+      "url": "https://ro.scribd.com/document/437175475/SF-Statie-Berceni-Centura-Borderou-Semnat",
+      "dateOfDocument": "2018-12",
+      "retrievedAt": "2026-11-18",
+      "category": "DRAWING_INDEX",
+      "reuse": "FACTUAL_CITATION_ONLY"
+    },
+    {
+      "id": "sicap-tudor-arghezi-2019",
+      "publisher": "Sectorul 4 și Metrorex · Jurnalul Oficial al Uniunii Europene",
+      "title": "Berceni–Centură · anunț de proiectare și execuție 2019/S 190-463036",
+      "url": "https://ted.europa.eu/ro/notice/463036-2019/pdf",
+      "dateOfDocument": "2019-10-02",
+      "retrievedAt": "2026-11-18",
+      "category": "PROCUREMENT_REFERENCE",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "pdfPages": 13,
+      "documentPortalUrl": "https://www.e-licitatie.ro/pub/notices/c-notice/v2/view/100244974"
+    },
+    {
+      "id": "metroul-pth-orizont-peron",
+      "publisher": "S.C. Metroul S.A. · fișier indexat din Forumul Metrou Ușor",
+      "title": "Stația Orizont · plan nivel peron, proiect tehnic",
+      "url": "https://forum.metrouusor.com/File?id=131421",
+      "dateOfDocument": "2014-03",
+      "retrievedAt": "2026-11-18",
+      "category": "INDEXED_TECHNICAL_DRAWING",
+      "reuse": "FACTUAL_CITATION_ONLY",
+      "inspection": "SEARCH_INDEX_ONLY"
+    }
+  ],
+  "findings": [
+    {
+      "siteIds": [
+        "site:academia-militara"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 28",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        28
+      ],
+      "nameOnPlan": "Academia Militară"
+    },
+    {
+      "siteIds": [
+        "site:constantin-brancusi"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 29",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        29
+      ],
+      "nameOnPlan": "Brâncuși"
+    },
+    {
+      "siteIds": [
+        "site:tudor-vladimirescu"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 30",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        30
+      ],
+      "nameOnPlan": "Drumul Taberei 34"
+    },
+    {
+      "siteIds": [
+        "site:eroilor-2"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 31",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        31
+      ],
+      "nameOnPlan": "Eroilor 2"
+    },
+    {
+      "siteIds": [
+        "site:favorit"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 32",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        32
+      ],
+      "nameOnPlan": "Favorit"
+    },
+    {
+      "siteIds": [
+        "site:orizont"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 33",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        33
+      ],
+      "nameOnPlan": "Orizont"
+    },
+    {
+      "siteIds": [
+        "site:parc-drumul-taberei"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 34",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        34
+      ],
+      "nameOnPlan": "Parc Drumul Taberei"
+    },
+    {
+      "siteIds": [
+        "site:raul-doamnei"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 35",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        35
+      ],
+      "nameOnPlan": "Râul Doamnei"
+    },
+    {
+      "siteIds": [
+        "site:romancierilor"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 36",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        36
+      ],
+      "nameOnPlan": "Romancierilor"
+    },
+    {
+      "siteIds": [
+        "site:valea-ialomitei"
+      ],
+      "sourceId": "pmb-puz-m5",
+      "kind": "DESIGN_PLAN",
+      "shortLabel": "PUZ 2010 · p. 37",
+      "claim": "Plan de vestibul, plan de situație și secțiuni din documentația de proiect. Execuția conform planșei și starea echipamentelor nu sunt stabilite.",
+      "pages": [
+        37
+      ],
+      "nameOnPlan": "Valea Ialomiței"
+    },
+    {
+      "siteIds": [
+        "site:tudor-vladimirescu"
+      ],
+      "sourceId": "metrorex-m5-2014",
+      "kind": "NAME_CROSSWALK",
+      "shortLabel": "Denumire veche confirmată",
+      "claim": "Metrorex asociază explicit Tudor Vladimirescu cu denumirea de proiect Drumul Taberei 34.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "siteIds": [
+        "site:eroilor-1",
+        "site:eroilor-2"
+      ],
+      "sourceId": "metrorex-eroilor-2023",
+      "kind": "STRUCTURAL_AT_OPENING",
+      "shortLabel": "Corespondență deschisă în 2023",
+      "claim": "Metrorex confirmă deschiderea corespondenței directe și deservirea celor două peroane Eroilor 1. Comunicatul descrie un lift interior pentru pasajele transversale și o legătură pe lift de la peronul lărgit spre vestibul. Relația dintre active și traseul complet stradă–tren trebuie verificată.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "siteIds": [
+        "site:laminorului"
+      ],
+      "sourceId": "metrorex-m4-2017",
+      "kind": "STRUCTURAL_AT_OPENING",
+      "shortLabel": "Deschidere 2017",
+      "claim": "Patru accese cu scări fixe, escalatoare și lifturi descrise la inaugurare.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "siteIds": [
+        "site:straulesti"
+      ],
+      "sourceId": "metrorex-m4-description",
+      "kind": "PROJECT_DESCRIPTION",
+      "shortLabel": "Stație și terminal",
+      "claim": "Descrierea proiectului alocă documentație stației și nodului intermodal. Echipamentele terminalului se inventariază separat de traseul până la peron.",
+      "pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "siteIds": [
+        "site:tudor-arghezi"
+      ],
+      "sourceId": "metrorex-tudor-2023",
+      "kind": "STRUCTURAL_AT_OPENING",
+      "shortLabel": "Dotări la deschidere",
+      "claim": "Metrorex raportează șapte lifturi, șapte escalatoare și cinci accese la deschidere.",
+      "pages": [
+        2
+      ]
+    },
+    {
+      "siteIds": [
+        "site:aparatorii-patriei"
+      ],
+      "sourceId": "ps4-aparatorii-2024",
+      "kind": "PROPOSAL",
+      "shortLabel": "Al doilea acces propus",
+      "claim": "Documentația descrie un acces nordic la data elaborării și propune al doilea acces. Punerea în funcțiune a propunerii rămâne de verificat.",
+      "pages": [
+        6,
+        8
+      ]
+    },
+    {
+      "siteIds": [
+        "site:piata-iancului"
+      ],
+      "sourceId": "metrorex-iancului-2023",
+      "kind": "VISUAL_ACCESSIBILITY_AT_INSTALLATION",
+      "shortLabel": "Ghidaj tactil și Braille 2023",
+      "claim": "Montare documentată a benzilor, două panouri exterioare și două interioare. Comunicatul descrie ghidarea audio Step Hear în cadrul proiectului.",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "siteIds": [
+        "site:piata-unirii-1",
+        "site:piata-unirii-2"
+      ],
+      "sourceId": "tpbi-pmud-study",
+      "kind": "HISTORICAL_PASSENGER_ROUTE",
+      "shortLabel": "Traseu istoric descris",
+      "claim": "Descriere istorică a transferului prin exterior, cu lifturile celor două amplasamente și o excepție tarifară raportată. Tariful și traseul actual necesită confirmare.",
+      "pages": [
+        224
+      ]
+    },
+    {
+      "siteIds": [
+        "site:piata-victoriei-1",
+        "site:piata-victoriei-2"
+      ],
+      "sourceId": "tpbi-pmud-study",
+      "kind": "HISTORICAL_PASSENGER_ROUTE",
+      "shortLabel": "Traseu istoric descris",
+      "claim": "Descriere istorică a accesului de la Lascăr Catargiu, a trecerii cu echipamente intermediare și a legăturii către peroane. Asistența la platforma mobilă trebuie reconfirmată.",
+      "pages": [
+        224,
+        225
+      ]
+    },
+    {
+      "siteIds": [
+        "site:aviatorilor"
+      ],
+      "sourceId": "tpbi-pmud-study",
+      "kind": "HISTORICAL_PASSENGER_ROUTE",
+      "shortLabel": "Traseu istoric descris",
+      "claim": "Descriere istorică a lifturilor și a continuității prin rampe și platforme mobile. Utilizarea platformelor implică personal potrivit descrierii din 2017.",
+      "pages": [
+        225
+      ]
+    },
+    {
+      "siteIds": [
+        "site:nicolae-grigorescu-1",
+        "site:nicolae-grigorescu-2"
+      ],
+      "sourceId": "tpbi-pmud-study",
+      "kind": "HISTORICAL_PASSENGER_ROUTE",
+      "shortLabel": "Traseu istoric descris",
+      "claim": "Descriere istorică a folosirii liftului exterior de la amplasamentul 1 și a pasajului către amplasamentul 2.",
+      "pages": [
+        225
+      ]
+    },
+    {
+      "siteIds": ["site:aviatorilor"],
+      "sourceId": "growup-mymaps",
+      "kind": "UNDATED_COMMUNITY_NOTE",
+      "shortLabel": "Marcaj comunitar · traseu cu asistență",
+      "claim": "Marcajul avertizează asupra unei discontinuități între lifturi și reproduce descrierea din 2017 a platformelor mobile și rampelor asistate. Configurația curentă și disponibilitatea asistenței nu sunt stabilite.",
+      "markerName": "Aviatorilor Lift"
+    },
+    {
+      "siteIds": ["site:pipera"],
+      "sourceId": "growup-mymaps",
+      "kind": "UNDATED_COMMUNITY_NOTE",
+      "shortLabel": "Marcaj comunitar · lift interior și rampă",
+      "claim": "Marcajul descrie un lift din interiorul clădirii și o rampă la ieșire. Parcursul complet, panta și liftul deservind fiecare nivel rămân de verificat.",
+      "markerName": "Pipera Lift"
+    },
+    {
+      "siteIds": ["site:constantin-brancoveanu"],
+      "sourceId": "growup-mymaps",
+      "kind": "UNDATED_COMMUNITY_NOTE",
+      "shortLabel": "Marcaj comunitar · rampă între lifturi",
+      "claim": "Marcajul descrie o succesiune de două lifturi cu trepte și o rampă între ele. Dimensiunile, panta și sensul utilizabil rămân de verificat.",
+      "markerName": "Constantin Brâncoveanu Lift"
+    },
+    {
+      "siteIds": ["site:basarab-1", "site:basarab-2"],
+      "sourceId": "growup-mymaps",
+      "kind": "UNDATED_COMMUNITY_NOTE",
+      "shortLabel": "Marcaj comunitar · lifturi lângă tramvai",
+      "claim": "Marcajul complexului semnalează opriri ocazionale ale lifturilor de lângă stația de tramvai. Identitatea echipamentelor, amplasamentul de metrou, data și durata opririlor rămân necunoscute.",
+      "markerName": "Basarab Lift"
+    },
+    {
+      "siteIds": [
+        "site:eroilor-2"
+      ],
+      "sourceId": "metrorex-m5-archive-eroilor-2",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:academia-militara"
+      ],
+      "sourceId": "metrorex-m5-archive-academia-militara",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:orizont"
+      ],
+      "sourceId": "metrorex-m5-archive-orizont",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:favorit"
+      ],
+      "sourceId": "metrorex-m5-archive-favorit",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:tudor-vladimirescu"
+      ],
+      "sourceId": "metrorex-m5-archive-tudor-vladimirescu",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:parc-drumul-taberei"
+      ],
+      "sourceId": "metrorex-m5-archive-parc-drumul-taberei",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:romancierilor"
+      ],
+      "sourceId": "metrorex-m5-archive-romancierilor",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:constantin-brancusi"
+      ],
+      "sourceId": "metrorex-m5-archive-constantin-brancusi",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:valea-ialomitei"
+      ],
+      "sourceId": "metrorex-m5-archive-valea-ialomitei",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:raul-doamnei"
+      ],
+      "sourceId": "metrorex-m5-archive-raul-doamnei",
+      "kind": "PROJECT_SITE_LAYOUT",
+      "shortLabel": "Plan de situație · arhiva M5",
+      "claim": "Imagine publicată de proiect și verificată vizual. Reprezintă amplasamentul și accesele marcate în proiect. Data capturii indică arhivarea, iar configurația interioară recepționată și starea echipamentelor rămân neconfirmate."
+    },
+    {
+      "siteIds": [
+        "site:universitate"
+      ],
+      "sourceId": "oar-parcaj-universitate-anexa-3",
+      "kind": "ADJACENT_AREA_PLAN",
+      "shortLabel": "A04–A06, A08 · proiectul parcajului",
+      "claim": "A04 marchează o intrare de metrou pe planul de la suprafață. A05, A06 și A08 reprezintă subsolurile și secțiunile parcajului. Planul vestibulului de stație, peroanele și parcursul călătorilor nu pot fi deduse din acestea.",
+      "sheets": [
+        "A04",
+        "A05",
+        "A06",
+        "A08"
+      ]
+    },
+    {
+      "siteIds": [
+        "site:tudor-arghezi"
+      ],
+      "sourceId": "metroul-sf-tudor-borderou",
+      "kind": "DRAWING_INDEX",
+      "shortLabel": "Borderou SF · AR.01, AR.02, AR.04",
+      "claim": "Borderoul enumeră planurile de accesuri și subtraversare, vestibuluri și nivel peron. Un index confirmă denumirile planșelor, iar conținutul lor trebuie verificat pe exemplarele grafice.",
+      "sheets": [
+        "P738/2018–SF.01–AR.01",
+        "P738/2018–SF.01–AR.02",
+        "P738/2018–SF.01–AR.04"
+      ]
+    },
+    {
+      "siteIds": [
+        "site:berceni"
+      ],
+      "sourceId": "metroul-sf-tudor-borderou",
+      "kind": "DRAWING_INDEX",
+      "shortLabel": "Borderou SF · PG.03",
+      "claim": "Borderoul enumeră un plan de situație separat pentru stația Berceni existentă. Planul nivelurilor pentru călători nu este descris de această referință.",
+      "sheets": [
+        "P738/2018–SF.01–PG.03"
+      ]
+    },
+    {
+      "siteIds": [
+        "site:tudor-arghezi"
+      ],
+      "sourceId": "sicap-tudor-arghezi-2019",
+      "kind": "PROCUREMENT_REFERENCE",
+      "shortLabel": "Anunț oficial de achiziție · 2019",
+      "claim": "Anunțul identifică procedura pentru stația Berceni–Centură și trimite la dosarul SEAP. La verificare, pagina publică SEAP a încărcat interfața, iar serviciul public nu a returnat anunțul și nu a listat anexe.",
+      "pages": [1, 2]
+    },
+    {
+      "siteIds": [
+        "site:orizont"
+      ],
+      "sourceId": "metroul-pth-orizont-peron",
+      "kind": "INDEXED_TECHNICAL_DRAWING",
+      "shortLabel": "PTh 2014 · peron, fișier indexat",
+      "claim": "Indexul public identifică desenul, faza PTh și planul la nivelul peronului. Descărcarea integrală a fost blocată de verificarea site-ului.",
+      "sheets": [
+        "5.01.AUT1.2.INFO.17-PD.001.MSA.MTX.00"
+      ]
+    }
+  ],
+  "equipmentInventory": [
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 1,
+      "nameAsPublished": "Preciziei",
+      "candidateSiteIds": [
+        "site:preciziei"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 1,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 2,
+      "nameAsPublished": "Păcii",
+      "candidateSiteIds": [
+        "site:pacii"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 1,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 3,
+      "nameAsPublished": "Gorjului",
+      "candidateSiteIds": [
+        "site:gorjului"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 6,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 4,
+      "nameAsPublished": "Lujerului",
+      "candidateSiteIds": [
+        "site:lujerului"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 5,
+      "nameAsPublished": "Politehnica",
+      "candidateSiteIds": [
+        "site:politehnica"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 1,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 6,
+      "nameAsPublished": "Izvor",
+      "candidateSiteIds": [
+        "site:izvor"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 3,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 7,
+      "nameAsPublished": "Piața Unirii 1",
+      "candidateSiteIds": [
+        "site:piata-unirii-1"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 8,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 8,
+      "nameAsPublished": "Timpuri Noi",
+      "candidateSiteIds": [
+        "site:timpuri-noi"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 9,
+      "nameAsPublished": "Mihai Bravu",
+      "candidateSiteIds": [
+        "site:mihai-bravu"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": null,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 10,
+      "nameAsPublished": "Dristor 1",
+      "candidateSiteIds": [
+        "site:dristor-1"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 3,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 11,
+      "nameAsPublished": "Nicolae Grigorescu 1",
+      "candidateSiteIds": [
+        "site:nicolae-grigorescu-1"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 12,
+      "nameAsPublished": "1 Decembrie 1918",
+      "candidateSiteIds": [
+        "site:1-decembrie-1918"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 7,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 13,
+      "nameAsPublished": "Nicolae Teclu",
+      "candidateSiteIds": [
+        "site:nicolae-teclu"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 4,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 14,
+      "nameAsPublished": "Anghel Saligny",
+      "candidateSiteIds": [
+        "site:anghel-saligny"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 3,
+      "movingWalkways": null,
+      "lifts": 1,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 15,
+      "nameAsPublished": "Pipera",
+      "candidateSiteIds": [
+        "site:pipera"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": null,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 16,
+      "nameAsPublished": "Aurel Vlaicu",
+      "candidateSiteIds": [
+        "site:aurel-vlaicu"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 1,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 17,
+      "nameAsPublished": "Aviatorilor",
+      "candidateSiteIds": [
+        "site:aviatorilor"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 1,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": 2
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 18,
+      "nameAsPublished": "Piața Victoriei 1",
+      "candidateSiteIds": [
+        "site:piata-victoriei-1"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 6,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 19,
+      "nameAsPublished": "Piața Romană",
+      "candidateSiteIds": [
+        "site:piata-romana"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 3,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 20,
+      "nameAsPublished": "Universitate",
+      "candidateSiteIds": [
+        "site:universitate"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 9,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 21,
+      "nameAsPublished": "Piața Unirii 2",
+      "candidateSiteIds": [
+        "site:piata-unirii-2"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 5,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 22,
+      "nameAsPublished": "Tineretului",
+      "candidateSiteIds": [
+        "site:tineretului"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 5,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 1,
+      "row": 23,
+      "nameAsPublished": "Eroii Revoluției",
+      "candidateSiteIds": [
+        "site:eroii-revolutiei"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 24,
+      "nameAsPublished": "Constantin Brâncoveanu",
+      "candidateSiteIds": [
+        "site:constantin-brancoveanu"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 1,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 25,
+      "nameAsPublished": "Piața Sudului",
+      "candidateSiteIds": [
+        "site:piata-sudului"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 26,
+      "nameAsPublished": "Apărătorii Patriei",
+      "candidateSiteIds": [
+        "site:aparatorii-patriei"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": null,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 27,
+      "nameAsPublished": "Dimitrie Leonida",
+      "candidateSiteIds": [
+        "site:dimitrie-leonida"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": null,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 28,
+      "nameAsPublished": "Berceni",
+      "candidateSiteIds": [
+        "site:berceni"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": null,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 29,
+      "nameAsPublished": "Republica",
+      "candidateSiteIds": [
+        "site:republica"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": null,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 30,
+      "nameAsPublished": "Costin Georgian",
+      "candidateSiteIds": [
+        "site:costin-georgian"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 31,
+      "nameAsPublished": "Titan",
+      "candidateSiteIds": [
+        "site:titan"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 32,
+      "nameAsPublished": "Nicolae Grigorescu 2",
+      "candidateSiteIds": [
+        "site:nicolae-grigorescu-2"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 1,
+      "movingWalkways": null,
+      "lifts": null,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 33,
+      "nameAsPublished": "Piața Iancului",
+      "candidateSiteIds": [
+        "site:piata-iancului"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 5,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 34,
+      "nameAsPublished": "Stefan cel Mare",
+      "candidateSiteIds": [
+        "site:stefan-cel-mare"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 3,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 35,
+      "nameAsPublished": "Piața Victoriei 2",
+      "candidateSiteIds": [
+        "site:piata-victoriei-2"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 5,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": 1
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 36,
+      "nameAsPublished": "Gara de Nord",
+      "candidateSiteIds": [
+        "site:gara-de-nord-1",
+        "site:gara-de-nord-2"
+      ],
+      "scope": "SITE_NOT_SPECIFIED",
+      "escalators": 10,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 37,
+      "nameAsPublished": "Basarab",
+      "candidateSiteIds": [
+        "site:basarab-1",
+        "site:basarab-2"
+      ],
+      "scope": "SITE_NOT_SPECIFIED",
+      "escalators": 7,
+      "movingWalkways": null,
+      "lifts": 4,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 38,
+      "nameAsPublished": "Crângasi",
+      "candidateSiteIds": [
+        "site:crangasi"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": null,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 39,
+      "nameAsPublished": "Petrache Poenaru",
+      "candidateSiteIds": [
+        "site:petrache-poenaru"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 40,
+      "nameAsPublished": "Grozăvești",
+      "candidateSiteIds": [
+        "site:grozavesti"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 41,
+      "nameAsPublished": "Gara de Nord 2",
+      "candidateSiteIds": [
+        "site:gara-de-nord-2"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 7,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 42,
+      "nameAsPublished": "Grivița",
+      "candidateSiteIds": [
+        "site:grivita"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 4,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 43,
+      "nameAsPublished": "1 Mai",
+      "candidateSiteIds": [
+        "site:1-mai"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 5,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 44,
+      "nameAsPublished": "Jiului",
+      "candidateSiteIds": [
+        "site:jiului"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 4,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 45,
+      "nameAsPublished": "Parc Bazilescu",
+      "candidateSiteIds": [
+        "site:parc-bazilescu"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 2,
+      "movingWalkways": null,
+      "lifts": 1,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 46,
+      "nameAsPublished": "Laminorului",
+      "candidateSiteIds": [
+        "site:laminorului"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 10,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 47,
+      "nameAsPublished": "Străulesti",
+      "candidateSiteIds": [
+        "site:straulesti"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 11,
+      "movingWalkways": 2,
+      "lifts": 10,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 48,
+      "nameAsPublished": "Eroilor 1+2",
+      "candidateSiteIds": [
+        "site:eroilor-1",
+        "site:eroilor-2"
+      ],
+      "scope": "COMBINED_TOTAL",
+      "escalators": 24,
+      "movingWalkways": null,
+      "lifts": 7,
+      "inclinedPlatforms": 1
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 49,
+      "nameAsPublished": "Academia Militară",
+      "candidateSiteIds": [
+        "site:academia-militara"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 14,
+      "movingWalkways": null,
+      "lifts": 6,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 50,
+      "nameAsPublished": "Orizont",
+      "candidateSiteIds": [
+        "site:orizont"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 6,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 51,
+      "nameAsPublished": "Favorit",
+      "candidateSiteIds": [
+        "site:favorit"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 14,
+      "movingWalkways": null,
+      "lifts": 5,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 52,
+      "nameAsPublished": "Tudor Vladimirescu",
+      "candidateSiteIds": [
+        "site:tudor-vladimirescu"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 10,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 2,
+      "row": 53,
+      "nameAsPublished": "Parc Drumul Taberei",
+      "candidateSiteIds": [
+        "site:parc-drumul-taberei"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 13,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 3,
+      "row": 54,
+      "nameAsPublished": "Romancierilor",
+      "candidateSiteIds": [
+        "site:romancierilor"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 8,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 3,
+      "row": 55,
+      "nameAsPublished": "Valea Ialomiței",
+      "candidateSiteIds": [
+        "site:valea-ialomitei"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 7,
+      "movingWalkways": null,
+      "lifts": 2,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 3,
+      "row": 56,
+      "nameAsPublished": "Brâncusi",
+      "candidateSiteIds": [
+        "site:constantin-brancusi"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 8,
+      "movingWalkways": null,
+      "lifts": 3,
+      "inclinedPlatforms": null
+    },
+    {
+      "sourceId": "metrorex-equipment-recent",
+      "page": 3,
+      "row": 57,
+      "nameAsPublished": "Râul Doamnei",
+      "candidateSiteIds": [
+        "site:raul-doamnei"
+      ],
+      "scope": "NAMED_SITE",
+      "escalators": 12,
+      "movingWalkways": null,
+      "lifts": 4,
+      "inclinedPlatforms": null
+    }
+  ],
+  "communityMarkerCountsByComplex": {
+    "1-mai": 1,
+    "academia-militara": 2,
+    "anghel-saligny": 1,
+    "aparatorii-patriei": 1,
+    "aurel-vlaicu": 1,
+    "aviatorilor": 1,
+    "basarab": 1,
+    "berceni": 1,
+    "constantin-brancoveanu": 1,
+    "constantin-brancusi": 1,
+    "costin-georgian": 1,
+    "crangasi": 1,
+    "dristor": 1,
+    "eroii-revolutiei": 1,
+    "favorit": 1,
+    "gara-de-nord": 1,
+    "gorjului": 1,
+    "grivita": 1,
+    "grozavesti": 1,
+    "izvor": 1,
+    "jiului": 1,
+    "laminorului": 1,
+    "lujerului": 1,
+    "nicolae-grigorescu": 1,
+    "nicolae-teclu": 1,
+    "orizont": 1,
+    "pacii": 1,
+    "parc-bazilescu": 1,
+    "parc-drumul-taberei": 1,
+    "petrache-poenaru": 1,
+    "piata-iancului": 1,
+    "piata-romana": 1,
+    "piata-sudului": 1,
+    "piata-unirii": 2,
+    "piata-victoriei": 1,
+    "pipera": 1,
+    "politehnica": 1,
+    "preciziei": 1,
+    "raul-doamnei": 1,
+    "republica": 1,
+    "romancierilor": 1,
+    "stefan-cel-mare": 1,
+    "straulesti": 1,
+    "timpuri-noi": 1,
+    "titan": 1,
+    "tudor-vladimirescu": 1,
+    "universitate": 1,
+    "valea-ialomitei": 1
+  },
+  "missingForPassengerRouting": [
+    {
+      "field": "PASSENGER_PLAN_AS_BUILT",
+      "request": "Plan simplificat post-execuție pentru fiecare nivel public, cu dată, revizie și legendă. Fără spații tehnice."
+    },
+    {
+      "field": "ENTRANCES_AND_LEVELS",
+      "request": "ID și denumire pentru fiecare intrare și ieșire, coordonate la suprafață, latura străzii, program, cote și nivelele deservite."
+    },
+    {
+      "field": "DIRECTED_LINKS_AND_MEASUREMENTS",
+      "request": "Legături în ambele sensuri verificate separat, trepte și praguri, lățime liberă, pantă, suprafață, distanțe și zone de manevră."
+    },
+    {
+      "field": "EQUIPMENT_DEPENDENCIES",
+      "request": "Identificator public pentru lifturi și platforme, niveluri deservite, lățimea ușii și a cabinei, sarcina și rutele alternative."
+    },
+    {
+      "field": "GATES_AND_TRANSFERS",
+      "request": "Porți accesibile, sensuri, retaxare, trasee interioare/exterioare și asistență la fiecare transfer între peroane."
+    },
+    {
+      "field": "PLATFORM_AND_TRAIN_INTERFACE",
+      "request": "Fețe de peron, destinații pe sens, puncte de îmbarcare, tip de tren, gol orizontal și diferență de nivel pe sens."
+    },
+    {
+      "field": "OPERATIONAL_AVAILABILITY_AND_ASSISTANCE",
+      "request": "Sursă oficială datată pentru fiecare activ, ID, fereastră, incident, redeschidere și procedura/existența asistenței."
+    },
+    {
+      "field": "WAYFINDING",
+      "request": "Ghidaj tactil, Braille, ghidare audio și semnalizare, cu plasare, continuitate, punctele de decizie și revizia instalației."
+    },
+    {
+      "field": "REUSE",
+      "request": "Termeni de reutilizare și publicare pentru planuri, geometrii derivate, schițe și actualizări."
+    }
+  ]
+}

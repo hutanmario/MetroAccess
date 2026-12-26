@@ -1,0 +1,172 @@
+{
+  "sourceId": "tpbi-gtfs-6.41.1",
+  "feedVersion": "6.41.1",
+  "sha256": "f06ddabad6ff5bd6809c3f0fbf2f230f619faa3c6945e492a9028e5c192d8b44",
+  "scheduleValidationDate": "2026-11-18",
+  "lines": {
+    "M1": {
+      "logicalStops": 22,
+      "directedSegments": 42,
+      "observedPatterns": 18,
+      "scheduledTripsOnValidationDate": 307,
+      "missingMainPatternsOnValidationDate": [],
+      "missingDirectedSegments": [],
+      "unexpectedDirectedSegments": []
+    },
+    "M2": {
+      "logicalStops": 15,
+      "directedSegments": 28,
+      "observedPatterns": 14,
+      "scheduledTripsOnValidationDate": 408,
+      "missingMainPatternsOnValidationDate": [],
+      "missingDirectedSegments": [],
+      "unexpectedDirectedSegments": []
+    },
+    "M3": {
+      "logicalStops": 15,
+      "directedSegments": 28,
+      "observedPatterns": 9,
+      "scheduledTripsOnValidationDate": 299,
+      "missingMainPatternsOnValidationDate": [],
+      "missingDirectedSegments": [],
+      "unexpectedDirectedSegments": []
+    },
+    "M4": {
+      "logicalStops": 8,
+      "directedSegments": 14,
+      "observedPatterns": 2,
+      "scheduledTripsOnValidationDate": 289,
+      "missingMainPatternsOnValidationDate": [],
+      "missingDirectedSegments": [],
+      "unexpectedDirectedSegments": []
+    },
+    "M5": {
+      "logicalStops": 10,
+      "directedSegments": 18,
+      "observedPatterns": 5,
+      "scheduledTripsOnValidationDate": 327,
+      "missingMainPatternsOnValidationDate": [],
+      "missingDirectedSegments": [],
+      "unexpectedDirectedSegments": []
+    }
+  },
+  "lineStopTotal": 70,
+  "tripWheelchairTags": {
+    "empty": 2810
+  },
+  "stopWheelchairTags": {
+    "empty": 127
+  },
+  "gtfsParentStations": 59,
+  "distinctPublishedStopNames": 64,
+  "gtfsLevelCount": 2,
+  "pathwayFields": [
+    "from_stop_id",
+    "is_bidirectional",
+    "pathway_id",
+    "pathway_mode",
+    "to_stop_id"
+  ],
+  "metroInfrastructure": {
+    "entranceRecords": 208,
+    "platformReferences": 127,
+    "boardingAreaRecords": 24,
+    "locationsWithoutCoordinates": 0,
+    "routingLocationsWithoutLevel": 0,
+    "pathwayRows": 801,
+    "bidirectionalPathwayRows": 628,
+    "pathwaysByMode": {
+      "elevator": 184,
+      "escalator": 195,
+      "stairs": 320,
+      "walkway": 102
+    }
+  },
+  "priorityComplexes": {
+    "Piața Unirii": {
+      "entranceRecords": 9,
+      "platformReferences": 4,
+      "boardingAreaRecords": 0,
+      "locationsWithoutCoordinates": 0,
+      "routingLocationsWithoutLevel": 0,
+      "pathwayRows": 47,
+      "bidirectionalPathwayRows": 43,
+      "pathwaysByMode": {
+        "elevator": 16,
+        "escalator": 8,
+        "stairs": 23
+      }
+    },
+    "Piața Victoriei": {
+      "entranceRecords": 3,
+      "platformReferences": 4,
+      "boardingAreaRecords": 0,
+      "locationsWithoutCoordinates": 0,
+      "routingLocationsWithoutLevel": 0,
+      "pathwayRows": 20,
+      "bidirectionalPathwayRows": 16,
+      "pathwaysByMode": {
+        "elevator": 4,
+        "escalator": 4,
+        "stairs": 12
+      }
+    },
+    "Eroilor": {
+      "entranceRecords": 8,
+      "platformReferences": 5,
+      "boardingAreaRecords": 0,
+      "locationsWithoutCoordinates": 0,
+      "routingLocationsWithoutLevel": 0,
+      "pathwayRows": 60,
+      "bidirectionalPathwayRows": 50,
+      "pathwaysByMode": {
+        "elevator": 10,
+        "escalator": 10,
+        "stairs": 30,
+        "walkway": 10
+      }
+    },
+    "Gara de Nord": {
+      "entranceRecords": 10,
+      "platformReferences": 4,
+      "boardingAreaRecords": 0,
+      "locationsWithoutCoordinates": 0,
+      "routingLocationsWithoutLevel": 0,
+      "pathwayRows": 34,
+      "bidirectionalPathwayRows": 24,
+      "pathwaysByMode": {
+        "elevator": 4,
+        "escalator": 12,
+        "stairs": 18
+      }
+    },
+    "Basarab": {
+      "entranceRecords": 6,
+      "platformReferences": 4,
+      "boardingAreaRecords": 0,
+      "locationsWithoutCoordinates": 0,
+      "routingLocationsWithoutLevel": 0,
+      "pathwayRows": 52,
+      "bidirectionalPathwayRows": 32,
+      "pathwaysByMode": {
+        "elevator": 12,
+        "escalator": 20,
+        "stairs": 20
+      }
+    },
+    "Nicolae Grigorescu": {
+      "entranceRecords": 5,
+      "platformReferences": 3,
+      "boardingAreaRecords": 0,
+      "locationsWithoutCoordinates": 0,
+      "routingLocationsWithoutLevel": 0,
+      "pathwayRows": 25,
+      "bidirectionalPathwayRows": 14,
+      "pathwaysByMode": {
+        "elevator": 6,
+        "escalator": 11,
+        "stairs": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,633 @@
+/* The glass skin changes presentation only; maps and profiles stay independent. */
+.glass-shell {
+  --map: #132235;
+  --panel: #1b3045;
+  --line: rgba(204, 225, 245, 0.1);
+  --muted: #a6bbce;
+  --accent: #b1d6f2;
+  --floating-material: linear-gradient(155deg, rgba(122, 156, 189, 0.13), rgba(22, 42, 63, 0.62));
+  --floating-border: rgba(213, 233, 250, 0.15);
+  --floating-shadow: 0 12px 36px rgba(3, 12, 23, 0.15), inset 0 1px 0 rgba(237, 248, 255, 0.06);
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, "Source Sans 3", system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse at 9% 5%, rgba(81, 118, 153, 0.32), transparent 54%),
+    radial-gradient(ellipse at 88% 88%, rgba(53, 87, 130, 0.25), transparent 54%), #101f30;
+  color-scheme: dark;
+}
+.glass-shell button {
+  border-radius: 16px;
+}
+.glass-shell h1,
+.glass-shell h2,
+.glass-shell h3 {
+  font-family: inherit;
+}
+.glass-shell .topbar {
+  position: absolute;
+  inset: 18px 20px auto;
+  height: 48px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 18px;
+  background: transparent;
+  border: 0;
+  pointer-events: none;
+}
+.glass-shell .brand {
+  justify-self: start;
+  gap: 0;
+  min-height: 48px;
+  padding: 8px 15px;
+  border: 1px solid var(--floating-border);
+  border-radius: 999px;
+  background: var(--floating-material);
+  backdrop-filter: blur(32px) saturate(135%);
+  -webkit-backdrop-filter: blur(32px) saturate(135%);
+  box-shadow: var(--floating-shadow);
+  pointer-events: auto;
+}
+.glass-shell .metrorex-logo {
+  width: 132px;
+  height: 32px;
+}
+.glass-shell .top-actions {
+  justify-self: end;
+  gap: 8px;
+  pointer-events: auto;
+}
+.glass-shell .header-info {
+  color: #a8bfd1;
+}
+.glass-shell .top-actions > button {
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--floating-border);
+  background: var(--floating-material);
+  backdrop-filter: blur(32px) saturate(135%);
+  -webkit-backdrop-filter: blur(32px) saturate(135%);
+  box-shadow: var(--floating-shadow);
+}
+.glass-shell .routing-options-button {
+  font-size: 12px;
+  gap: 8px;
+  padding: 0 10px;
+  border-radius: 10px;
+  min-height: 36px;
+  color: #c7dbe9;
+}
+.glass-shell .routing-options-button:hover,
+.glass-shell .icon-button:hover {
+  background: rgba(184, 213, 238, 0.08);
+}
+.glass-shell .workspace {
+  height: 100dvh;
+  position: relative;
+  display: block;
+}
+.glass-shell .side-panel {
+  position: absolute;
+  top: 88px;
+  left: 20px;
+  right: auto;
+  bottom: auto;
+  width: 320px;
+  height: fit-content;
+  max-height: calc(100dvh - 108px);
+  border: 1px solid var(--floating-border);
+  border-radius: 26px;
+  background: linear-gradient(155deg, rgba(69, 97, 125, 0.36), rgba(23, 42, 62, 0.65));
+  backdrop-filter: blur(40px) saturate(135%);
+  -webkit-backdrop-filter: blur(40px) saturate(135%);
+  box-shadow: var(--floating-shadow);
+}
+.glass-shell .panel-content {
+  padding: 25px 22px 12px;
+  flex: 0 0 auto;
+}
+.glass-shell .panel-heading {
+  margin-bottom: 23px;
+  align-items: center;
+}
+.glass-shell .panel-heading h1 {
+  font-size: 27px;
+  line-height: 1.25;
+  font-weight: 500;
+  margin: 0;
+}
+.glass-shell .journey-fields {
+  gap: 17px;
+}
+.glass-shell .station-field label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #b6cbdc;
+  margin-bottom: 7px;
+}
+.glass-shell .input-wrap {
+  height: 48px;
+  border-radius: 17px;
+  border-color: rgba(197, 222, 242, 0.15);
+  background: rgba(9, 24, 39, 0.2);
+  color: #b9cddd;
+}
+.glass-shell .input-wrap.active {
+  background: rgba(45, 67, 89, 0.25);
+  border-color: rgba(173, 210, 237, 0.4);
+}
+.glass-shell .input-wrap:focus-within {
+  outline: 2px solid rgba(172, 214, 245, 0.7);
+  outline-offset: 2px;
+}
+.glass-shell .input-wrap input {
+  font-size: 14px;
+}
+.glass-shell .input-wrap input::placeholder {
+  color: #9eb5c8;
+}
+.glass-shell .swap-button {
+  border-radius: 50%;
+  border-color: rgba(189, 216, 240, 0.22);
+  background: #263e54;
+  width: 30px;
+  height: 30px;
+  top: 70px;
+}
+.glass-shell .map-selection-tip {
+  min-height: 32px;
+  margin-top: 10px;
+  font-size: 11px;
+  color: #a4c6de;
+}
+.glass-shell .routing-options-trigger {
+  margin: 9px 0 15px;
+  min-height: 48px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(196, 221, 242, 0.09);
+  border-bottom: 0;
+}
+.glass-shell .routing-options-trigger strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+.glass-shell .routing-options-icon {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  background: transparent;
+  color: #b3ccdf;
+}
+.glass-shell .primary-button {
+  border-radius: 999px;
+  min-height: 48px;
+  font-size: 14px;
+  font-weight: 600;
+  background: linear-gradient(180deg, #c0ddf2, #a2c9e6);
+  border-color: rgba(225, 242, 255, 0.35);
+  box-shadow:
+    0 4px 14px rgba(3, 14, 26, 0.09),
+    inset 0 1px 0 rgba(246, 252, 255, 0.25);
+  color: #162d40;
+}
+.glass-shell .primary-button:hover {
+  background: linear-gradient(180deg, #c0dff4, #a6cde8);
+}
+.glass-shell .secondary-button {
+  border-radius: 999px;
+  background: rgba(165, 199, 226, 0.045);
+  border-color: rgba(195, 222, 242, 0.17);
+}
+.glass-shell .panel-footer {
+  min-height: 36px;
+  padding: 0 18px 15px 22px;
+  border: 0;
+  color: #9db4c7;
+  font-size: 10px;
+}
+.glass-shell .suggestions {
+  background: rgba(36, 57, 78, 0.94);
+  border-color: rgba(197, 222, 242, 0.17);
+  border-radius: 12px;
+  padding: 5px;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+.glass-shell .suggestions button {
+  border-radius: 7px;
+}
+.glass-shell .suggestions button[aria-selected="true"],
+.glass-shell .suggestions button:hover {
+  background: rgba(176, 211, 238, 0.12);
+}
+.glass-shell .map-area,
+.glass-shell .leaflet-host,
+.glass-shell .leaflet-container {
+  background: transparent;
+}
+.glass-shell .map-area {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.glass-shell .map-panel {
+  position: relative;
+}
+.glass-shell .map-canvas {
+  flex: 1;
+  height: 100%;
+}
+.glass-shell .map-mode {
+  position: absolute;
+  right: 20px;
+  top: 88px;
+  z-index: 420;
+  height: 44px;
+  border-radius: 999px;
+  padding: 4px;
+  gap: 2px;
+  background: var(--floating-material);
+  border: 1px solid var(--floating-border);
+  backdrop-filter: blur(32px) saturate(140%);
+  -webkit-backdrop-filter: blur(32px) saturate(140%);
+  box-shadow: var(--floating-shadow);
+}
+.glass-shell .map-mode button {
+  min-height: 32px;
+  border-radius: 999px;
+  padding: 0 12px;
+  font-size: 11px;
+  gap: 6px;
+  color: #adc4d7;
+}
+.glass-shell .map-mode button[aria-pressed="true"] {
+  border-color: rgba(208, 230, 248, 0.12);
+  background: rgba(165, 199, 228, 0.14);
+  color: #e1eef8;
+}
+.glass-shell .map-mode button:hover {
+  background: rgba(177, 208, 233, 0.1);
+}
+.glass-shell .map-controls {
+  top: 145px;
+  right: 20px;
+  border-color: var(--floating-border);
+  border-radius: 999px;
+  background: var(--floating-material);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  box-shadow: var(--floating-shadow);
+}
+.glass-shell .map-controls button {
+  width: 38px;
+  height: 40px;
+  font-size: 23px;
+  border-radius: 0;
+  border-color: rgba(199, 224, 244, 0.09);
+}
+.glass-shell .map-controls button:hover:not(:disabled) {
+  background: rgba(182, 214, 239, 0.1);
+}
+.glass-shell .map-footer {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 24px;
+  z-index: 410;
+  display: flex;
+  min-height: 42px;
+  padding: 5px 7px;
+  border: 1px solid var(--floating-border);
+  border-radius: 999px;
+  background: var(--floating-material);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  box-shadow: var(--floating-shadow);
+}
+.glass-shell .line-legend {
+  gap: 2px;
+}
+.glass-shell .line-legend button {
+  min-height: 30px;
+  padding: 0 8px;
+  gap: 6px;
+  font-size: 11px;
+  border-radius: 999px;
+}
+.glass-shell .line-legend button > span {
+  width: 16px;
+  height: 3px;
+}
+.glass-shell .line-legend button:hover,
+.glass-shell .line-legend button[aria-pressed="true"] {
+  border-color: rgba(190, 222, 246, 0.14);
+  background: rgba(164, 203, 231, 0.11);
+}
+.glass-shell .map-caption {
+  top: 99px;
+  left: 365px;
+  font-size: 11px;
+  max-width: calc(100% - 575px);
+  color: #b8ccdc;
+}
+.glass-shell .map-bottom-note {
+  bottom: 88px;
+  left: 25px;
+  right: 20px;
+}
+.glass-shell .map-hint {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  padding: 0;
+  font-size: 11px;
+  color: #aac5d9;
+  gap: 7px;
+}
+.glass-shell .map-type-note {
+  position: absolute;
+  right: 0;
+  bottom: -53px;
+  font-size: 9px;
+  line-height: 1.4;
+  max-width: 170px;
+  margin-left: auto;
+  background: rgba(17, 32, 49, 0.7);
+  padding: 3px 6px;
+  border-radius: 5px;
+  color: #b3c8d8;
+}
+.glass-shell .map-landmarks .district {
+  display: none;
+}
+.glass-shell .tile-error {
+  top: 149px;
+  left: 365px;
+  right: 74px;
+  border-radius: 10px;
+  border-color: rgba(211, 190, 147, 0.25);
+  background: rgba(53, 52, 45, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.glass-shell .route-options button {
+  border-radius: 9px 9px 0 0;
+}
+.glass-shell .route-options button[aria-pressed="true"] {
+  background: rgba(173, 211, 240, 0.08);
+}
+.glass-shell .results-heading h1 {
+  font-size: 24px;
+}
+.glass-shell .route-total > strong {
+  font-weight: 400;
+  font-size: 30px;
+}
+.glass-shell .route-options,
+.glass-shell .dialog-header,
+.glass-shell .preference-row {
+  border-color: rgba(194, 219, 241, 0.12);
+}
+.glass-shell .dialog {
+  border-radius: 26px;
+  border-color: rgba(207, 230, 250, 0.18);
+  background: rgba(25, 44, 64, 0.84);
+  backdrop-filter: blur(36px) saturate(125%);
+  -webkit-backdrop-filter: blur(36px) saturate(125%);
+}
+.glass-shell .dialog::backdrop {
+  background: rgba(5, 15, 26, 0.4);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+.glass-shell .dialog-header {
+  border-color: rgba(199, 222, 243, 0.09);
+  background: rgba(29, 49, 69, 0.88);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+.glass-shell .dialog-header h2 {
+  font-size: 24px;
+}
+
+
+
+.glass-shell .station-interchange-note {
+  border-radius: 11px;
+}
+
+
+.glass-shell .station-section,
+.glass-shell .source-links a {
+  border-color: rgba(192, 220, 242, 0.1);
+}
+
+.glass-shell .error-note {
+  background: rgba(124, 72, 81, 0.18);
+  border-radius: 10px;
+  border-color: rgba(217, 150, 155, 0.25);
+}
+@media (min-width: 1500px) {
+  .glass-shell .side-panel {
+    width: 332px;
+  }
+  .glass-shell .panel-content {
+    padding: 38px 28px 26px;
+  }
+}
+@media (max-width: 1000px) and (min-width: 701px) {
+  .glass-shell .side-panel {
+    width: 292px;
+    left: 16px;
+  }
+  .glass-shell .topbar {
+    inset: 18px 16px auto;
+    padding: 0;
+    gap: 12px;
+  }
+  .glass-shell .routing-options-button > span {
+    display: none;
+  }
+  .glass-shell .routing-options-button {
+    padding: 0 3px;
+  }
+  .glass-shell .panel-content {
+    padding: 24px 20px 12px;
+  }
+  .glass-shell .map-caption,
+  .glass-shell .tile-error {
+    left: 328px;
+  }
+}
+@media (max-width: 700px) {
+  .glass-shell .topbar {
+    inset: 12px 12px auto;
+    height: 44px;
+    padding: 0;
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+  }
+  .glass-shell .metrorex-logo {
+    width: 108px;
+    height: 28px;
+  }
+  .glass-shell .brand {
+    min-height: 44px;
+    padding: 7px 12px;
+  }
+  .glass-shell .top-actions {
+    display: flex;
+  }
+  .glass-shell .workspace {
+    height: 100dvh;
+    display: block;
+  }
+  .glass-shell .side-panel {
+    position: fixed;
+    top: auto;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+    max-height: min(73dvh, calc(100dvh - 88px));
+    background: linear-gradient(155deg, rgba(37, 60, 83, 0.94), rgba(24, 43, 63, 0.98));
+    border-radius: 26px;
+    border: 1px solid var(--floating-border);
+    backdrop-filter: blur(40px) saturate(135%);
+    -webkit-backdrop-filter: blur(40px) saturate(135%);
+    transform: translateY(calc(100% + 25px));
+  }
+  .glass-shell .side-panel.open {
+    transform: none;
+  }
+  .glass-shell .panel-content {
+    padding: 17px 22px 12px;
+  }
+  .glass-shell .panel-heading {
+    margin-bottom: 22px;
+  }
+  .glass-shell .panel-heading h1 {
+    font-size: 25px;
+  }
+  .glass-shell .mobile-sheet-handle {
+    background: rgba(182, 207, 228, 0.45);
+    width: 30px;
+  }
+  .glass-shell .swap-button {
+    top: 69px;
+  }
+  .glass-shell .map-selection-tip {
+    min-height: 36px;
+  }
+  .glass-shell .routing-options-trigger {
+    margin-top: 9px;
+    margin-bottom: 15px;
+  }
+  .glass-shell .panel-footer {
+    min-height: 34px;
+    padding-left: 22px;
+  }
+  .glass-shell .map-mode {
+    top: 74px;
+    right: 12px;
+  }
+  .glass-shell .map-controls {
+    top: 130px;
+    right: 12px;
+  }
+  .glass-shell .map-controls button {
+    width: 38px;
+    height: 42px;
+  }
+  .glass-shell .map-footer {
+    left: 50%;
+    bottom: 86px;
+    min-height: 40px;
+    padding: 5px 6px;
+  }
+  .glass-shell .line-legend {
+    width: auto;
+    gap: 1px;
+  }
+  .glass-shell .line-legend button {
+    min-height: 29px;
+    font-size: 10px;
+    padding: 0 8px;
+    gap: 5px;
+  }
+  .glass-shell .line-legend button > span {
+    width: 13px;
+  }
+  .glass-shell .map-bottom-note,
+  .glass-shell [data-mode="city"] .map-bottom-note {
+    bottom: 142px;
+    left: 20px;
+    right: 16px;
+    gap: 8px;
+  }
+  .glass-shell .map-type-note {
+    display: block;
+    max-width: 143px;
+    font-size: 8px;
+    bottom: -108px;
+  }
+  .glass-shell .map-caption {
+    left: 17px;
+    top: 82px;
+    max-width: calc(100% - 185px);
+    font-size: 10px;
+    flex-wrap: wrap;
+  }
+  .glass-shell .mobile-plan-button {
+    border-radius: 999px;
+    border-color: rgba(197, 224, 245, 0.21);
+    background: var(--floating-material);
+    backdrop-filter: blur(32px) saturate(135%);
+    -webkit-backdrop-filter: blur(32px) saturate(135%);
+    box-shadow: var(--floating-shadow);
+    min-height: 48px;
+  }
+  .glass-shell .dialog {
+    width: calc(100% - 24px);
+    max-height: calc(100dvh - 92px);
+    margin: auto 12px 12px;
+    border-radius: 26px;
+  }
+  .glass-shell .tile-error {
+    left: 16px;
+    top: 132px;
+  }
+}
+@media (max-width: 360px) {
+  .glass-shell .topbar {
+    padding: 0;
+    gap: 10px;
+  }
+  .glass-shell .metrorex-logo {
+    width: 94px;
+  }
+  .glass-shell .brand {
+    padding: 7px 10px;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass-shell .brand,
+  .glass-shell .top-actions > button,
+  .glass-shell .side-panel,
+  .glass-shell .dialog,
+  .glass-shell .dialog-header,
+  .glass-shell .map-mode,
+  .glass-shell .map-controls,
+  .glass-shell .map-footer {
+    background-color: #1c3045;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}

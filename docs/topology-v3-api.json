@@ -1,0 +1,82 @@
+{
+  "projectionHash": "3e8bd3715b80a6e050dfaa8f34d4e3d0832a8aad58c730b71d021c0671aa7d10",
+  "revisionId": "c1eec84f92d34bbe2dd004a85f8770e67d65105b0a8b83323175b26fc753f8e1",
+  "graphAudit": {
+    "status": "passed",
+    "nodesByLabel": {
+      "Station": 57,
+      "Call": 433,
+      "Line": 5,
+      "Service": 40,
+      "Site": 64,
+      "Stop": 70
+    },
+    "relationshipsByType": {
+      "HAS_SITE": 64,
+      "HAS_STOP": 70,
+      "NEXT_CALL": 393,
+      "AT_STOP": 433,
+      "BLOCKS_TRANSFER": 36,
+      "HAS_CALL": 433,
+      "ON_LINE": 110,
+      "TRANSFER_TO": 38
+    },
+    "domainNodes": 669,
+    "domainRelationships": 1577,
+    "ownership": 669,
+    "revisionNodes": 670,
+    "revisionRelationships": 2246,
+    "foreignRelationships": 0,
+    "state": "PUBLISHED",
+    "registryHash": "d8056acda528ca29f136fe3ee7a370a060be553a5521d3752424bcb3dc22b3c1",
+    "projectionHash": "3e8bd3715b80a6e050dfaa8f34d4e3d0832a8aad58c730b71d021c0671aa7d10"
+  },
+  "liveProjectionParity": false,
+  "controls": [
+    {
+      "origin": "pipera",
+      "destination": "tudor-arghezi",
+      "objective": "MIN_STOPS",
+      "segments": 14,
+      "transfers": 0,
+      "alternatives": 2
+    },
+    {
+      "origin": "valea-ialomitei",
+      "destination": "raul-doamnei",
+      "objective": "MIN_STOPS",
+      "segments": 3,
+      "transfers": 1,
+      "alternatives": 0
+    },
+    {
+      "origin": "academia-militara",
+      "destination": "grivita",
+      "objective": "MIN_STOPS",
+      "segments": 6,
+      "transfers": 2,
+      "alternatives": 2
+    },
+    {
+      "origin": "eroilor",
+      "destination": "piata-victoriei",
+      "objective": "MIN_STOPS",
+      "segments": 5,
+      "transfers": 1,
+      "alternatives": 2
+    },
+    {
+      "origin": "eroilor",
+      "destination": "piata-victoriei",
+      "objective": "MIN_TRANSFERS",
+      "segments": 6,
+      "transfers": 0,
+      "alternatives": 2
+    }
+  ],
+  "byStatus": {
+    "YES": 51,
+    "NO": 6,
+    "UNKNOWN": 0
+  }
+}

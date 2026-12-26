@@ -1,0 +1,148 @@
+{
+  "artifactSha256": {
+    "accessibility-observations.json": "c46bdcb565b843128115e11714aadd70fd410e72309d8b6afaa7aad69648d372",
+    "provenance.json": "d7a3e81386563ad439d67a3699f4a24ce70c5f7cbb31e19f4cea36478dbe1411",
+    "topology.json": "5de4eb04bfaee4d52017be100e7ea3f7b6da2f15a0a13324533cae755f377471"
+  },
+  "auraDbFreeEstimate": {
+    "conservativeAuraFreeLimits": {
+      "nodes": 50000,
+      "relationships": 175000
+    },
+    "publishedAuraDbFreeLimits": {
+      "nodes": 200000,
+      "relationships": 400000
+    },
+    "topologyOnly": {
+      "nodes": 2193,
+      "relationships": 7021
+    },
+    "twoExpandedRevisionsUpperEstimate": {
+      "nodes": 11282,
+      "relationships": 34202
+    },
+    "withReportedInfrastructure": {
+      "nodes": 5641,
+      "relationships": 17101
+    }
+  },
+  "checksPassed": [
+    "provenance",
+    "identityAndTopology",
+    "boardingCardinalities",
+    "historicalInventoryReconciliation",
+    "pathwayDirectionsAndStatus",
+    "networkOnlyItineraries",
+    "fareReentryPolicy",
+    "auraCapacityEstimate"
+  ],
+  "counts": {
+    "boardingAreaReferences": 24,
+    "boardingInterfaces": 0,
+    "boardingPoints": 0,
+    "complexes": 57,
+    "directedPathwayObservations": 1429,
+    "entranceReferences": 208,
+    "evidence": 3133,
+    "lines": 5,
+    "liveEquipmentObservations": 0,
+    "platformFaces": 0,
+    "platformReferences": 127,
+    "publishedPathwayRows": 801,
+    "railSegments": 130,
+    "serviceCalls": 433,
+    "servicePatterns": 40,
+    "sites": 64,
+    "sources": 12,
+    "stationStops": 70,
+    "transferObservations": 66,
+    "transferOptions": 38
+  },
+  "externalGaps": [
+    "PHYSICAL_PLATFORM_MAPPING",
+    "BOARDING_AND_ALIGHTING_MEASUREMENTS",
+    "CURRENT_INFRASTRUCTURE_AVAILABILITY",
+    "GTFS_REDISTRIBUTION_TERMS"
+  ],
+  "fareReentryCallEdges": 34,
+  "historicalEquipmentInventory": {
+    "missingSites": [
+      "site:dristor-2"
+    ],
+    "publishedTotal": {
+      "escalatorCount": 285,
+      "inclinedMobilePlatformCount": 4,
+      "liftCount": 153
+    },
+    "sourceRows": 63,
+    "sumMinusPublishedTotal": {
+      "escalatorCount": -3,
+      "inclinedMobilePlatformCount": 2,
+      "liftCount": -2
+    },
+    "sumOfNumericCells": {
+      "escalatorCount": 282,
+      "inclinedMobilePlatformCount": 6,
+      "liftCount": 151
+    }
+  },
+  "reachableOrderedComplexPairsWithoutFareReentry": 3192,
+  "revisionId": "2f72a08fa7741e90ddb8c895d1363526f8e50d187c63be32d94509e003eb2896",
+  "sampleItineraries": [
+    {
+      "coverage": "NETWORK_ONLY",
+      "destination": "tudor-arghezi",
+      "origin": "pipera",
+      "segmentCount": 14,
+      "status": "UNVERIFIED",
+      "transferCount": 0
+    },
+    {
+      "coverage": "NETWORK_ONLY",
+      "destination": "republica",
+      "origin": "pantelimon",
+      "segmentCount": 1,
+      "status": "UNVERIFIED",
+      "transferCount": 0
+    },
+    {
+      "coverage": "NETWORK_ONLY",
+      "destination": "raul-doamnei",
+      "origin": "valea-ialomitei",
+      "segmentCount": 3,
+      "status": "UNVERIFIED",
+      "transferCount": 1
+    },
+    {
+      "coverage": "NETWORK_ONLY",
+      "destination": "valea-ialomitei",
+      "origin": "raul-doamnei",
+      "segmentCount": 3,
+      "status": "UNVERIFIED",
+      "transferCount": 1
+    },
+    {
+      "coverage": "NETWORK_ONLY",
+      "destination": "politehnica",
+      "origin": "academia-militara",
+      "segmentCount": 2,
+      "status": "UNVERIFIED",
+      "transferCount": 1
+    }
+  ],
+  "segmentsByLine": {
+    "M1": 42,
+    "M2": 28,
+    "M3": 28,
+    "M4": 14,
+    "M5": 18
+  },
+  "serviceDate": "2026-11-18",
+  "sourceSha256": "f06ddabad6ff5bd6809c3f0fbf2f230f619faa3c6945e492a9028e5c192d8b44",
+  "transferOptionsByKind": {
+    "FARE_REENTRY": 2,
+    "INTERCHANGE": 20,
+    "SAME_STOP_REBOARDING": 2,
+    "SHARED_SITE": 14
+  }
+}

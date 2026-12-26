@@ -1,0 +1,492 @@
+{
+  "url": "https://www.metrorex.ro/storage/documents/1732693185harta_metrorex.pdf",
+  "sha256": "5580b6ca28856bc36ec63b0e121dba958b8349c01bf689c4ba5799be1ccd8001",
+  "page": 1,
+  "coordinateSystem": "PDF points from page's top-left, [x0,y0,x1,y1]",
+  "scope": "Station complex. A visible symbol on at least one part marks the complex. The symbol says nothing about a specific access or present availability.",
+  "stations": {
+    "1-decembrie-1918": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        525.372,
+        365.376,
+        535.416,
+        374.834
+      ]
+    },
+    "1-mai": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        255.815,
+        182.094,
+        265.86,
+        191.552
+      ]
+    },
+    "academia-militara": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        276.27,
+        308.284,
+        284.463,
+        315.999
+      ]
+    },
+    "anghel-saligny": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        592.574,
+        355.142,
+        602.618,
+        364.6
+      ]
+    },
+    "aparatorii-patriei": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        407.418,
+        416.036,
+        417.462,
+        425.494
+      ]
+    },
+    "aurel-vlaicu": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        336.014,
+        161.956,
+        346.058,
+        171.414
+      ]
+    },
+    "aviatorilor": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        314.84,
+        199.642,
+        324.884,
+        209.1
+      ]
+    },
+    "basarab": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        268.339,
+        214.91,
+        278.383,
+        224.368
+      ]
+    },
+    "berceni": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        444.362,
+        431.253,
+        454.406,
+        440.711
+      ]
+    },
+    "constantin-brancoveanu": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        365.918,
+        388.708,
+        375.962,
+        398.166
+      ]
+    },
+    "constantin-brancusi": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        166.229,
+        370.235,
+        174.421,
+        377.95
+      ]
+    },
+    "costin-georgian": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        494.785,
+        299.586,
+        504.829,
+        309.043
+      ]
+    },
+    "crangasi": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        238.355,
+        249.302,
+        248.399,
+        258.76
+      ]
+    },
+    "dimitrie-leonida": {
+      "accessibilityStatus": "NO",
+      "symbolBox": null
+    },
+    "dristor": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        437.219,
+        347.553,
+        447.263,
+        357.011
+      ]
+    },
+    "eroii-revolutiei": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        360.387,
+        372.614,
+        370.431,
+        382.072
+      ]
+    },
+    "eroilor": {
+      "accessibilityStatus": "NO",
+      "symbolBox": null
+    },
+    "favorit": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        229.181,
+        334.668,
+        237.374,
+        342.382
+      ]
+    },
+    "gara-de-nord": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        287.474,
+        248.09,
+        297.518,
+        257.548
+      ]
+    },
+    "gorjului": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        149.295,
+        297.286,
+        159.339,
+        306.744
+      ]
+    },
+    "grivita": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        270.823,
+        197.283,
+        280.867,
+        206.741
+      ]
+    },
+    "grozavesti": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        248.582,
+        278.313,
+        258.626,
+        287.771
+      ]
+    },
+    "izvor": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        314.84,
+        294.673,
+        324.884,
+        304.131
+      ]
+    },
+    "jiului": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        234.682,
+        154.767,
+        244.726,
+        164.225
+      ]
+    },
+    "laminorului": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        201.101,
+        123.378,
+        211.145,
+        132.836
+      ]
+    },
+    "lujerului": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        180.185,
+        278.112,
+        190.229,
+        287.57
+      ]
+    },
+    "mihai-bravu": {
+      "accessibilityStatus": "NO",
+      "symbolBox": null
+    },
+    "nicolae-grigorescu": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        507.265,
+        365.518,
+        515.016,
+        372.816
+      ]
+    },
+    "nicolae-teclu": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        556.143,
+        347.137,
+        566.187,
+        356.595
+      ]
+    },
+    "obor": {
+      "accessibilityStatus": "NO",
+      "symbolBox": null
+    },
+    "orizont": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        262.911,
+        321.794,
+        271.104,
+        329.509
+      ]
+    },
+    "pacii": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        126.086,
+        278.461,
+        136.13,
+        287.919
+      ]
+    },
+    "pantelimon": {
+      "accessibilityStatus": "NO",
+      "symbolBox": null
+    },
+    "parc-bazilescu": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        199.86,
+        153.54,
+        209.904,
+        162.998
+      ]
+    },
+    "parc-drumul-taberei": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        189.773,
+        325.15,
+        197.966,
+        332.864
+      ]
+    },
+    "petrache-poenaru": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        222.626,
+        268.897,
+        232.67,
+        278.355
+      ]
+    },
+    "piata-iancului": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        438.993,
+        273.436,
+        449.037,
+        282.894
+      ]
+    },
+    "piata-muncii": {
+      "accessibilityStatus": "NO",
+      "symbolBox": null
+    },
+    "piata-romana": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        342.639,
+        274.429,
+        352.684,
+        283.887
+      ]
+    },
+    "piata-sudului": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        368.209,
+        407.759,
+        378.253,
+        417.217
+      ]
+    },
+    "piata-unirii": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        369.379,
+        301.639,
+        379.423,
+        311.097
+      ]
+    },
+    "piata-victoriei": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        314.436,
+        245.414,
+        324.48,
+        254.871
+      ]
+    },
+    "pipera": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        366.201,
+        131.62,
+        375.549,
+        140.423
+      ]
+    },
+    "politehnica": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        232.796,
+        278.636,
+        242.84,
+        288.094
+      ]
+    },
+    "preciziei": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        73.466,
+        293.056,
+        83.51,
+        302.514
+      ]
+    },
+    "raul-doamnei": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        197.153,
+        383.108,
+        205.345,
+        390.822
+      ]
+    },
+    "republica": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        512.256,
+        284.686,
+        522.3,
+        294.144
+      ]
+    },
+    "romancierilor": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        163.39,
+        353.37,
+        171.583,
+        361.084
+      ]
+    },
+    "stefan-cel-mare": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        384.533,
+        252.157,
+        394.577,
+        261.615
+      ]
+    },
+    "straulesti": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        167.358,
+        121.97,
+        177.402,
+        131.428
+      ]
+    },
+    "timpuri-noi": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        395.332,
+        353.167,
+        405.376,
+        362.625
+      ]
+    },
+    "tineretului": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        369.54,
+        353.713,
+        379.584,
+        363.171
+      ]
+    },
+    "titan": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        514.5,
+        327.424,
+        524.544,
+        336.882
+      ]
+    },
+    "tudor-arghezi": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        454.065,
+        461.394,
+        464.109,
+        470.852
+      ]
+    },
+    "tudor-vladimirescu": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        181.758,
+        341.681,
+        189.951,
+        349.395
+      ]
+    },
+    "universitate": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        368.195,
+        278.112,
+        378.639,
+        287.57
+      ]
+    },
+    "valea-ialomitei": {
+      "accessibilityStatus": "YES",
+      "symbolBox": [
+        131.309,
+        357.565,
+        139.502,
+        365.279
+      ]
+    }
+  }
+}

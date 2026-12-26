@@ -1,0 +1,35 @@
+.routing-settings { display: grid; gap: 12px; margin: 20px 0; }
+.routing-settings label { display: flex; align-items: center; gap: 0.75rem; justify-content: space-between; }
+.routing-settings label:has(input) { justify-content: start; }
+.routing-settings select { max-width: 63%; min-height: 38px; color: #e1f0fa; background: #182f44; border: 1px solid #627e95; border-radius: 8px; padding: 0 8px; }
+.routing-settings input { accent-color: #b3d7ef; width: 20px; height: 20px; }
+.evidence-row { display: grid; gap: 4px; margin: 12px 0; color: #d0e3f0; overflow-wrap: anywhere; }
+.evidence-row a { color: #b9ddf6; text-decoration: underline; }
+.evidence-row summary { min-height: 32px; cursor: pointer; }
+.route-total strong { font-size: clamp(1rem, 2vw, 1.35rem); }
+.glass-shell .dialog[open] { display: flex; flex-direction: column; overflow: hidden; }
+.glass-shell .dialog .dialog-header { flex: none; }
+.glass-shell .dialog .dialog-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.glass-shell .dialog-actions { flex: none; padding: 12px clamp(18px, 3vw, 32px); background: #192e43; border-top: 1px solid var(--floating-border); }
+.glass-shell .workspace .side-panel { overflow: hidden; }
+.glass-shell .workspace .panel-content { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.glass-shell .planner-actions { flex: none; padding: 0 22px 12px; }
+.glass-shell .planner-actions .route-details-button { margin: 0; }
+.glass-shell .side-panel .panel-footer { background: #1a2e42; }
+.glass-shell a:focus-visible, .glass-shell button:focus-visible,
+.glass-shell input:focus-visible, .glass-shell summary:focus-visible, .glass-shell select:focus-visible {
+  outline: 2px solid #c5e5ff; outline-offset: 3px;
+}
+
+.map-station .transfer-ring {
+  fill: #14293d;
+  stroke: #e2eff9;
+  stroke-width: 2;
+}
+.map-station.is-transfer .station-name {
+  fill: #e8f4fd;
+  font-weight: 600;
+}
+.geo-station.is-transfer .geo-dot {
+  box-shadow: 0 0 0 2px #182d41, 0 0 0 3px #d3e8f7;
+}

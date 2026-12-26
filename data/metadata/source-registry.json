@@ -1,0 +1,143 @@
+{
+  "sources": [
+    {
+      "id": "tpbi-gtfs-6.41.1",
+      "publisher": "TPBI / FlashWeb IT; operator Metrorex",
+      "url": "https://gtfs.tpbi.ro/regional/BUCHAREST-REGION.zip",
+      "catalogUrl": "https://gtfs.tpbi.ro/regional/",
+      "version": "6.41.1",
+      "publishedAt": "2026-11-04",
+      "retrievedAt": "2026-11-18",
+      "sha256": "f06ddabad6ff5bd6809c3f0fbf2f230f619faa3c6945e492a9028e5c192d8b44",
+      "localFile": "data/raw/tpbi-6.41.1.zip",
+      "redistribution": "PENDING",
+      "attribution": "ADTPBI, FlashWeb IT și Metrorex conform attributions.txt",
+      "transformation": "Filtrare Metrorex și route_type=1; mapare ID-uri; tipare și apeluri din orar; extragere observații de infrastructură."
+    },
+    {
+      "id": "metrorex-map",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/1732693185harta_metrorex.pdf",
+      "version": "Harta cu Tudor Arghezi și extinderi marcate în pregătire",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "sha256": "5580b6ca28856bc36ec63b0e121dba958b8349c01bf689c4ba5799be1ccd8001",
+      "localFile": "data/raw/metrorex-map.pdf",
+      "redistribution": "RIGHTS_RESERVED",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Transcriere factuală a relațiilor topologice, amplasamentelor și tarifului din legenda și desenul de la p. 1."
+    },
+    {
+      "id": "metrorex-financial-2024",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/1748254910Situatie%20financiara%20anuala%20-%202024.pdf",
+      "version": "Exercițiul 2024",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "sha256": "f2306d3c8edfaebbfd2cae7766b650e5a09ffcdc925d167cc16227893b5ca5c0",
+      "localFile": "data/raw/metrorex-financial-2024.pdf",
+      "redistribution": "RIGHTS_RESERVED",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Extrase factuale pentru numărători și ramura M5, pp. 26–29; transcriere verificată vizual a inventarului pe stații, pp. 37–38 (paginile 122–123 ale PDF-ului)."
+    },
+    {
+      "id": "metrorex-board-2024",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/1752836317M.01-8307-30.05.2025%20Raport%20CA%202024.pdf",
+      "version": "Raport CA 2024",
+      "publishedAt": "2025-05-30",
+      "retrievedAt": "2026-11-18",
+      "redistribution": "PENDING",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Verificare factuală a deschiderii Tudor Arghezi și a numărului de stații."
+    },
+    {
+      "id": "metrorex-service-contract",
+      "publisher": "Ministerul Transporturilor și Infrastructurii / Metrorex, Portalul Legislativ",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/304458",
+      "version": "Contractul de servicii publice 2025–2029 din 19.12.2024",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "redistribution": "FACTUAL_CITATION_ONLY",
+      "attribution": "Portalul Legislativ",
+      "transformation": "Comparație cu programul de transport și succesiunile pe magistrale."
+    },
+    {
+      "id": "metrorex-m5-timetable",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/1724920004Eroilor%202.pdf",
+      "version": "Orar cu aplicare de la 29.07.2023",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "redistribution": "PENDING",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Verificare a destinațiilor publicate pentru ambele ramuri M5."
+    },
+    {
+      "id": "metrorex-pantelimon-timetable",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/1751882841Circ%20Pant-Rep%20A1346%2007.2025.pdf",
+      "version": "Programul Republica–Pantelimon, iulie 2025",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "redistribution": "PENDING",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Verificare factuală a serviciilor și terminusurilor pe M1."
+    },
+    {
+      "id": "metrorex-gate-instruction",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/1733207159IL%20-%20Supraveghere%20Acces%20si%20Informare%20Calatori.pdf",
+      "version": "IL 4.4.3.1.2-01, ediția II, revizia 0 din 20.12.2019",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "redistribution": "RIGHTS_RESERVED",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Extragerea regulii generale privind porțile speciale."
+    },
+    {
+      "id": "metrorex-access-overview",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/1.%20Cum%20sunt%20dotate%20statiile%20de%20metrou%20pentru%20accesul%20facil%20al%20calatorilor.pdf",
+      "version": "Fișa privind dotările de acces",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "redistribution": "PENDING",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Compararea totalurilor declarate, cu data de referință necunoscută."
+    },
+    {
+      "id": "tpbi-pmud-interim",
+      "publisher": "TPBI",
+      "url": "https://tpbi.ro/file/2025/07/R10-Raport-intermediar-PMUD-Bucuresti-Ilfov.pdf",
+      "version": "R10, raport intermediar PMUD București–Ilfov",
+      "publishedAt": null,
+      "retrievedAt": "2026-11-18",
+      "redistribution": "PENDING",
+      "attribution": "TPBI, raportul intermediar PMUD",
+      "transformation": "Extragerea observațiilor istorice despre lifturi și limitele de utilizare."
+    },
+    {
+      "id": "metrorex-tudor-arghezi-opening",
+      "publisher": "Metrorex",
+      "url": "https://www.metrorex.ro/storage/documents/171387585715%20noiembrie%202023-%20Darea%20%C3%AEn%20exploatare%20a%20sta%C8%9Biei%20de%20metrou%20Tudor%20Arghezi.pdf",
+      "version": "Comunicatul din 15 noiembrie 2023",
+      "publishedAt": "2023-11-15",
+      "retrievedAt": "2026-11-18",
+      "redistribution": "PENDING",
+      "attribution": "Metrorex S.A.",
+      "transformation": "Coroborarea inventarului de lifturi și scări rulante la deschiderea Tudor Arghezi și consemnarea numărului de accese."
+    },
+    {
+      "id": "metrorex-lift-procurement-2019",
+      "publisher": "Metrorex / Sistemul Electronic de Achiziții Publice",
+      "url": "https://www.metrorex.ro/storage/documents/CAN1010369%20Anunt%20de%20atribuire%20la%20anunt%20de%20participare.pdf",
+      "version": "CAN1010369",
+      "publishedAt": "2019-01-15",
+      "retrievedAt": "2026-11-18",
+      "redistribution": "FACTUAL_CITATION_ONLY",
+      "attribution": "Metrorex S.A. / SEAP",
+      "transformation": "Extragerea obiectului atribuirii și a cantității totale, fără inferențe despre punerea în funcțiune."
+    }
+  ]
+}

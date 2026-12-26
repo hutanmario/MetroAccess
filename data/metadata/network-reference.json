@@ -1,0 +1,24 @@
+{
+  "sources": ["metrorex-map", "metrorex-financial-2024", "metrorex-service-contract", "metrorex-m5-timetable", "metrorex-pantelimon-timetable"],
+  "validationDate": "2026-11-18",
+  "priorityComplexes": ["Piața Unirii", "Piața Victoriei", "Eroilor", "Gara de Nord", "Basarab", "Nicolae Grigorescu"],
+  "expectedPatterns": {
+    "M1": [
+      ["Pantelimon", "Republica", "Costin Georgian", "Titan", "Nicolae Grigorescu", "Dristor 1", "Mihai Bravu", "Timpuri Noi", "Piața Unirii 1", "Izvor", "Eroilor 1", "Grozăvești", "Petrache Poenaru", "Crângași", "Basarab 1", "Gara de Nord 1", "Piața Victoriei 2", "Ștefan cel Mare", "Obor", "Piața Iancului", "Piața Muncii", "Dristor 2"],
+      ["Republica", "Costin Georgian", "Titan", "Nicolae Grigorescu", "Dristor 1", "Mihai Bravu", "Timpuri Noi", "Piața Unirii 1", "Izvor", "Eroilor 1", "Grozăvești", "Petrache Poenaru", "Crângași", "Basarab 1", "Gara de Nord 1", "Piața Victoriei 2", "Ștefan cel Mare", "Obor", "Piața Iancului", "Piața Muncii", "Dristor 2"]
+    ],
+    "M2": [
+      ["Pipera", "Aurel Vlaicu", "Aviatorilor", "Piața Victoriei 1", "Piața Romană", "Universitate", "Piața Unirii 2", "Tineretului", "Eroii Revoluției", "Constantin Brâncoveanu", "Piața Sudului", "Apărătorii Patriei", "Dimitrie Leonida", "Berceni", "Tudor Arghezi"]
+    ],
+    "M3": [
+      ["Preciziei", "Păcii", "Gorjului", "Lujerului", "Politehnica", "Eroilor 1", "Izvor", "Piața Unirii 1", "Timpuri Noi", "Mihai Bravu", "Dristor 1", "Nicolae Grigorescu", "1 Decembrie 1918", "Nicolae Teclu", "Anghel Saligny"]
+    ],
+    "M4": [
+      ["Gara de Nord 2", "Basarab 2", "Grivița", "1 Mai", "Jiului", "Parc Bazilescu", "Laminorului", "Străulești"]
+    ],
+    "M5": [
+      ["Eroilor 2", "Academia Militară", "Orizont", "Favorit", "Tudor Vladimirescu", "Parc Drumul Taberei", "Romancierilor", "Constantin Brâncuși", "Râul Doamnei"],
+      ["Eroilor 2", "Academia Militară", "Orizont", "Favorit", "Tudor Vladimirescu", "Parc Drumul Taberei", "Romancierilor", "Valea Ialomiței"]
+    ]
+  }
+}
